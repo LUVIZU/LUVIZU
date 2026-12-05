@@ -22,8 +22,9 @@
 - 담당: 프론트엔드 (React)
 
 ### [Jobtology](https://github.com/SMU-GoodEyeDeer)
- Team Goodeyedeer GraphRAG 기반 인과관계 분석으로 학생들의 진로를 추천하는 AI 서비스 — 진행 중
+GraphRAG 기반 인과관계 분석으로 학생들의 진로를 추천하는 AI 서비스 (Team Goodeyedeer · 졸업 프로젝트)
 
+- **2026 졸업프로젝트 장려상 수상**
 - 추천 근거와 인과관계 그래프를 사용자가 탐색·이해할 수 있는 UI로 시각화
 - 담당: 프론트엔드 (React/TypeScript)
 
@@ -33,7 +34,7 @@
   - 아이디어톤 본선 진출 · 교내해커톤 · 중앙해커톤 참가
 - **2025~ · SMU-CLUB** — React 전환, 기획부터 서버 배포·운영까지
 - **2026 · Chaindrifter** — 핀테크 도메인 진입, KFIP 2026 본선, FIN:NECT 2026 지역예선, 미래에셋증권 AI 페스티벌 참가(팀명 ChainDrifters)
-- **2026~ · Goodeyedeer** — 졸업 프로젝트, GraphRAG 추천 결과를 시각화하는 프론트엔드 (진행 중)
+- **2026 · Goodeyedeer** — 졸업 프로젝트 완료, GraphRAG 추천 결과를 시각화하는 프론트엔드 개발, 장려상 수상
 
 ## 📫 Contact
 
